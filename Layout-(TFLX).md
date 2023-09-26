@@ -30,7 +30,10 @@ The TLFX job file can have DesignPoint, Arc, and Line added using the Add method
 
 IJob - Add Methods | Sample Code
 -- | --
-Add(DesignPoint point) | `var jobPath = @“C:\Projects\Sample1-Open.tflx”var jobservice = new JobService();using var job = jobservice.OpenJob(jobPath);var designPoint = DesignPoint.Create("100", 0, 0, 0, job.DefaultLayer);job.Add(designPoint);job.Save();`
+Add(DesignPoint point) | `var jobPath = @“C:\Projects\Sample1-Open.tflx”var jobservice = new JobService();
+using var job = jobservice.OpenJob(jobPath);
+var designPoint = DesignPoint.Create("100", 0, 0, 0, job.DefaultLayer);
+job.Add(designPoint);job.Save();`
 Add(Line line) | var jobPath = @“C:\Projects\Sample1-Open.tflx”var jobservice = new JobService();using var job = jobservice.OpenJob(jobPath);var startPoint = DesignPoint.Create("100", 0, 0, 0, job.DefaultLayer);var endPoint = DesignPoint.Create("101", 0, 0, 0, job.DefaultLayer);var line = Line.Create(startPoint, endPoint);job.Add(startPoint);job.Add(endPoint);job.Add(line);job.Save();
 Add(Arc arc) | var jobPath = @“C:\Projects\Sample1-Open.tflx”var jobservice = new JobService();using var job = jobservice.OpenJob(jobPath);var startPoint = DesignPoint.Create("100", 0, 0, 0, job.DefaultLayer);var endPoint = DesignPoint.Create("101", 0, 0, 0, job.DefaultLayer);var arcPoint = DesignPoint.Create("102", 0, 0, 0, job.DefaultLayer);var arc = Arc.Create(startPoint, endPoint, arcPoint);job.Add(startPoint);job.Add(endPoint);job.Add(arcPoint);
 Add(Layer layer) | var jobPath = @“C:\Projects\Sample1-Open.tflx”var jobservice = new JobService();using var job = jobservice.OpenJob(jobPath);var layer = Layer.Create("test");job.Add(layer);job.Save();
