@@ -19,4 +19,5 @@ This wiki provides information on the available interfaces and classes for clien
 * Trimble.Library.DataStorage.Sqlite
 
 **Nuget needs to be referred for Project SDK**
-Trimble.FieldLink.Project
+
+* Trimble.FieldLink.Project
