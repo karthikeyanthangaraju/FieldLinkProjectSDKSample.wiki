@@ -3,9 +3,20 @@
 
 _Job - Open_
 
+If you want to access a project that already exists, you can utilize the JobService class "OpenJob" method.
+
 `var jobPath = @“C:\Projects\Sample1-Open.tflx”`
 
 `var jobservice = new JobService();`
 
 `return jobservice.OpenJob(jobPath);`
 
+_Job - Create_
+
+The JobService class will utilize the OpenJob method to create a project, specifying the project path as a parameter.
+
+`var jobPath = @“C:\Projects\Sample-2-Create.tflx”`
+
+`var jobservice = new JobService();`
+
+`return jobservice.OpenJob(jobPath);`
