@@ -1,1 +1,1 @@
-Welcome to the FieldLinkProjectSDKSample wiki!
+This wiki provides information on the available interfaces and classes for client applications to use the TFLX job library in the Trimble FieldLink Project SDK and Layout.
